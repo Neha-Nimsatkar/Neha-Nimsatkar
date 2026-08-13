@@ -1,7 +1,7 @@
 ## Neha Nimsatkar
 
 ### ⚡ About Me
-I'm a Data Engineer and Streaming Systems Enthusiast. I build production-grade lakehouse pipelines and real-time fraud detection systems, with a focus on scalable architecture, data quality, and real-world impact .
+I'm a Data Engineer and Streaming Systems Enthusiast. I build production-grade lakehouse pipelines and real-time fraud detection systems, with a focus on scalable architecture, data quality, and real-world impact 🚀⚙️
 
 ---
 
@@ -47,6 +47,3 @@ I'm a Data Engineer and Streaming Systems Enthusiast. I build production-grade l
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1492neha@gmail.com)
 
 ---
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Neha-Nimsatkar&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Neha-Nimsatkar&layout=compact&hide_border=true)
