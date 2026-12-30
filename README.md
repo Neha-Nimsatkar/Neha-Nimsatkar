@@ -14,7 +14,7 @@
 <br>
  
 ## ⚡ About Me
-I engineer data systems that move from raw events to reliable decisions. My work spans **real-time streaming**, **lakehouse architecture** and **data infrastructure for ML on Kubernetes**, with a focus on performance, data quality and open source.
+I'm a third-year CSE student working across **data engineering, data platforms and distributed systems**. My work spans **real-time streaming**, **lakehouse architecture** and **data infrastructure for ML on Kubernetes**, with a focus on performance, data quality and open source.
  
 <br>
  
