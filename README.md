@@ -61,5 +61,5 @@ I'm a third-year CSE student working across **data engineering, data platforms a
  
 ## 🌱 Open Source
 - **Kubeflow:** Org Member · LFX Mentee
-- **Apache Arrow:** Contributor
+
  
